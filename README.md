@@ -38,19 +38,6 @@ See "Build" below.
 
 ---
 
-## What's new in 2.0
-
-- **New design** inspired by the tPay dashboard: floating rounded sidebar with icons, a top bar with a search box, one setting per line, lime-green accents.
-- **Slightly transparent window:** optional extra (on by default) that lets about 4% of your real desktop show through. The title bar and window border use the app's dark colour (Windows 11).
-- **Rounded everything:** dropdowns and text boxes are now rounded and dark like the rest of the app (no more square white boxes).
-- **Search** at the top finds any setting across all pages.
-- **Wallpaper picker:** 11 named wallpapers in a scrolling strip. The default is **Midnight Bloom**. You can still use your own image. The old wallpapers were removed.
-- **Fixed the ms-gamingoverlay popup:** Cub now registers do-nothing handlers for the Game Bar links, so Windows stops asking for an app.
-- **Drivers and runtimes page:**
-  - *Install missing runtimes* (on by default): Visual C++ 2015-2022 / 2013 / 2012 / 2010, .NET Desktop Runtime 8 and 10, DirectX End-User Runtime, WebView2. Each can be switched off, and only runtimes that are missing get installed.
-  - *Install and update drivers* (on by default): downloads missing and newer drivers from Windows Update.
-- Version number is **2.0**.
-
 ---
 
 ## Build
