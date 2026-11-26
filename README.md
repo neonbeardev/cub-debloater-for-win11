@@ -4,8 +4,6 @@
 
 Current version: **2.0**
 
-> **Status:** Treat new features as untested until you have tried them. Run it on a spare PC or make a backup first.
-
 ---
 
 ## Install
