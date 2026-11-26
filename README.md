@@ -68,13 +68,6 @@ You can also run it by hand from the **Actions** tab; the installer is then avai
 
 > Tip: if `bin`, `obj` or `out` folders were committed before, remove them from the repo once with `git rm -r --cached bin obj out`. The included `.gitignore` keeps them out from now on.
 
-### Changing the version number
-
-Edit **one line** in `Cub.csproj`:
-
-```xml
-<Version>2.0.0</Version>
-```
 
 The sidebar, file Properties and the .msi name follow it (2.0.0 is shown as "2.0" in the app). Use three numbers, like `2.1.0`.
 
